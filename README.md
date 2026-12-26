@@ -6,11 +6,11 @@ lead it. I also rescue code that another developer left broken.
 Senior full-stack engineer and tech lead, freelancing since 2013.
 [Expert-Vetted on Upwork (top 1%)][upwork], 100% Job Success, 80+ projects.
 
-### [Book a free 30-minute call →][book]
+**[Book a free 30-minute call →][book]**
 
 Tell me what you're building. If I'm the wrong person for it, I'll say so.
 
-## Two projects
+## Client work
 
 **[SmartLite][smartlite]** controls about 200 lamp poles at Gardens by the Bay, Singapore. I built
 it alone in three months for a fixed price. It has been in production since 2024, and I still
@@ -27,7 +27,7 @@ joined as tech lead when it had no developers, and hired them. The product was a
 
 ## Working with me
 
-- If it isn't working in the first five days, I refund what you paid.
+- If in the first five days you feel this isn't working, tell me and I refund what you paid.
 - We start with one or two weeks of work. Either of us can stop after that, and you keep everything.
 - Code, accounts, servers and keys are in your name from day one.
 - You see working software every week, with a short written update.
@@ -39,9 +39,9 @@ Singapore. Prefer writing? [hi@antonshubin.com](mailto:hi@antonshubin.com)
 ## Code you can read
 
 - **[Seed](https://github.com/spy4x/seed)**: the free SaaS starter I build MVPs on, with sign-in,
-  teams, Stripe billing, realtime and an offline app. [Try the demo](https://app.seedsaas.com).
+  teams, Stripe billing, realtime and an offline app. [Try Seed](https://app.seedsaas.com).
 - **[Pursekin](https://github.com/spy4x/pursekin)**: a finance tracker for families in any mix of
-  currencies. I'm building it on Seed, in public. [Try the demo](https://demo.pursekin.com).
+  currencies. I'm building it on Seed, in public. [Try Pursekin](https://demo.pursekin.com).
 - **[caldav-mcp](https://github.com/spy4x/caldav-mcp)**: lets an AI assistant manage your calendar
   and tasks.
 - **[mig](https://github.com/spy4x/mig)**: a small meeting scheduler. It runs my own booking page.
