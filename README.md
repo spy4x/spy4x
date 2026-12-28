@@ -44,8 +44,8 @@ Singapore. Prefer writing? [hi@antonshubin.com](mailto:hi@antonshubin.com)
   mix of currencies, built on Seed. It is live: [use the cloud](https://pursekin.com), host it
   yourself, or [open the demo](https://demo.pursekin.com) without an account.
 - **[Issuemill](https://issuemill.com)**: runs AI coding agents on GitHub issues. A second agent
-  reviews every change before it merges, and a daily limit caps the spend. I use it every day, and
-  I set it up for teams. Its code is not public yet.
+  reviews every change before it merges, and a daily limit caps the spend. I use it every day and can
+  set it up for your team. Its code is not public yet.
 - **[caldav-mcp](https://github.com/spy4x/caldav-mcp)**: lets an AI assistant manage your calendar
   and tasks.
 - **[mig](https://github.com/spy4x/mig)**: a small meeting scheduler. It runs my own booking page.
