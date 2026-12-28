@@ -36,12 +36,16 @@ joined as tech lead when it had no developers, and hired them. The product was a
 [Services and prices are public][catalog]. Contracts and invoices go through NeatSoft PTE LTD,
 Singapore. Prefer writing? [hi@antonshubin.com](mailto:hi@antonshubin.com)
 
-## Code you can read
+## My products and tools
 
 - **[Seed](https://github.com/spy4x/seed)**: the free SaaS starter I build MVPs on, with sign-in,
   teams, Stripe billing, realtime and an offline app. [Try Seed](https://app.seedsaas.com).
-- **[Pursekin](https://github.com/spy4x/pursekin)**: a finance tracker for families in any mix of
-  currencies. I'm building it on Seed, in public. [Try Pursekin](https://demo.pursekin.com).
+- **[Pursekin](https://github.com/spy4x/pursekin)**: a budget app for couples and families in any
+  mix of currencies, built on Seed. It is live: [use the cloud](https://pursekin.com), host it
+  yourself, or [open the demo](https://demo.pursekin.com) without an account.
+- **[Issuemill](https://issuemill.com)**: runs AI coding agents on GitHub issues. A second agent
+  reviews every change before it merges, and a daily limit caps the spend. I use it every day, and
+  I set it up for teams. Its code is not public yet.
 - **[caldav-mcp](https://github.com/spy4x/caldav-mcp)**: lets an AI assistant manage your calendar
   and tasks.
 - **[mig](https://github.com/spy4x/mig)**: a small meeting scheduler. It runs my own booking page.
@@ -55,7 +59,7 @@ Singapore. Prefer writing? [hi@antonshubin.com](mailto:hi@antonshubin.com)
 
 ## How I use AI
 
-AI agents write most of the code, under [my rules](https://github.com/spy4x/dotfiles). A separate
+AI agents write most of the code, under [my rules][how]. A separate
 reviewer agent checks each change before it merges, and every week I review the code and the agents'
 sessions. However the code was written, I answer for the result.
 
@@ -73,5 +77,6 @@ I also set this up for small teams, on their own repositories. [Ask me about it 
 [foodrazor]: https://antonshubin.com/work/foodrazor?utm_source=github&utm_medium=oss&utm_campaign=evergreen&utm_content=profile-readme
 [gopingu]: https://antonshubin.com/work/gopingu?utm_source=github&utm_medium=oss&utm_campaign=evergreen&utm_content=profile-readme
 [catalog]: https://antonshubin.com/catalog?utm_source=github&utm_medium=oss&utm_campaign=evergreen&utm_content=profile-readme
+[how]: https://antonshubin.com/how-i-work?utm_source=github&utm_medium=oss&utm_campaign=evergreen&utm_content=profile-readme
 [tools]: https://antonshubin.com/tools?utm_source=github&utm_medium=oss&utm_campaign=evergreen&utm_content=profile-readme
 [upwork]: https://www.upwork.com/freelancers/ashubin
